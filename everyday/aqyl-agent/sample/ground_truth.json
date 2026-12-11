@@ -1,0 +1,2527 @@
+{
+ "rows_total": 315,
+ "duplicates": 35,
+ "bad_phones": 8,
+ "rows": [
+  {
+   "row": 2,
+   "src": 51,
+   "is_duplicate": false,
+   "expected_name": "Омаров Дмитрй Аскарович",
+   "expected_phone": "+7 701 330 92 32",
+   "bad_phone": false
+  },
+  {
+   "row": 3,
+   "src": 65,
+   "is_duplicate": false,
+   "expected_name": "Иванов Нурлан Нурланович",
+   "expected_phone": "+7 702 869 99 38",
+   "bad_phone": false
+  },
+  {
+   "row": 4,
+   "src": 31,
+   "is_duplicate": false,
+   "expected_name": "Омаров Айгерим Ерлановна",
+   "expected_phone": "+7 707 315 86 92",
+   "bad_phone": false
+  },
+  {
+   "row": 5,
+   "src": 93,
+   "is_duplicate": false,
+   "expected_name": "Смагулов Айгерим Ерлановна",
+   "expected_phone": "+7 778 175 49 65",
+   "bad_phone": false
+  },
+  {
+   "row": 6,
+   "src": 9,
+   "is_duplicate": false,
+   "expected_name": "Нурпеисов Аружан Сериковна",
+   "expected_phone": "+7 702 669 78 48",
+   "bad_phone": false
+  },
+  {
+   "row": 7,
+   "src": 147,
+   "is_duplicate": false,
+   "expected_name": "Тулеуов Асель Ерлановна",
+   "expected_phone": "+7 776 909 27 55",
+   "bad_phone": false
+  },
+  {
+   "row": 8,
+   "src": 63,
+   "is_duplicate": false,
+   "expected_name": "Оспанов Тимур Бауыржанович",
+   "expected_phone": null,
+   "bad_phone": true
+  },
+  {
+   "row": 9,
+   "src": 86,
+   "is_duplicate": false,
+   "expected_name": "Ким Динара Ивановна",
+   "expected_phone": "+7 707 792 37 47",
+   "bad_phone": false
+  },
+  {
+   "row": 10,
+   "src": 26,
+   "is_duplicate": false,
+   "expected_name": "Петров Дана Нурлановна",
+   "expected_phone": "+7 775 427 84 98",
+   "bad_phone": false
+  },
+  {
+   "row": 11,
+   "src": 207,
+   "is_duplicate": false,
+   "expected_name": "Оспанов Тимур Аскарович",
+   "expected_phone": "+7 778 621 18 23",
+   "bad_phone": false
+  },
+  {
+   "row": 12,
+   "src": 91,
+   "is_duplicate": false,
+   "expected_name": "Серикбаев Тимур Ерланович",
+   "expected_phone": "+7 776 232 85 88",
+   "bad_phone": false
+  },
+  {
+   "row": 13,
+   "src": 278,
+   "is_duplicate": false,
+   "expected_name": "Жумабаев Томирис Аскаровна",
+   "expected_phone": "+7 707 476 87 01",
+   "bad_phone": false
+  },
+  {
+   "row": 14,
+   "src": 69,
+   "is_duplicate": false,
+   "expected_name": "Тулеуов Данияр Ерланович",
+   "expected_phone": "+7 705 102 49 94",
+   "bad_phone": false
+  },
+  {
+   "row": 15,
+   "src": 130,
+   "is_duplicate": false,
+   "expected_name": "Омаров Максим Нурланович",
+   "expected_phone": "+7 778 347 35 97",
+   "bad_phone": false
+  },
+  {
+   "row": 16,
+   "src": 95,
+   "is_duplicate": false,
+   "expected_name": "Ахметов Алия Сериковна",
+   "expected_phone": "+7 702 138 26 75",
+   "bad_phone": false
+  },
+  {
+   "row": 17,
+   "src": 16,
+   "is_duplicate": false,
+   "expected_name": "Сулейменов Алихан Аскарович",
+   "expected_phone": "+7 778 347 38 29",
+   "bad_phone": false
+  },
+  {
+   "row": 18,
+   "src": 243,
+   "is_duplicate": false,
+   "expected_name": "Сулейменов Артём Бауыржанович",
+   "expected_phone": "+7 702 260 42 23",
+   "bad_phone": false
+  },
+  {
+   "row": 19,
+   "src": 183,
+   "is_duplicate": false,
+   "expected_name": "Петров Зарина Нурлановна",
+   "expected_phone": "+7 701 174 26 84",
+   "bad_phone": false
+  },
+  {
+   "row": 20,
+   "src": 96,
+   "is_duplicate": false,
+   "expected_name": "Байжанов Зарина Нурлановна",
+   "expected_phone": "+7 776 179 64 05",
+   "bad_phone": false
+  },
+  {
+   "row": 21,
+   "src": 261,
+   "is_duplicate": false,
+   "expected_name": "Сулейменов Санжар Ерланович",
+   "expected_phone": "+7 705 524 10 56",
+   "bad_phone": false
+  },
+  {
+   "row": 22,
+   "src": 136,
+   "is_duplicate": false,
+   "expected_name": "Омаров Алия Нурлаовна",
+   "expected_phone": "+7 747 103 69 71",
+   "bad_phone": false
+  },
+  {
+   "row": 23,
+   "src": 14,
+   "is_duplicate": false,
+   "expected_name": "Ким Бауыржан Нурланович",
+   "expected_phone": "+7 778 346 57 87",
+   "bad_phone": false
+  },
+  {
+   "row": 24,
+   "src": 176,
+   "is_duplicate": false,
+   "expected_name": "Оспанов Мадина Бауыржановна",
+   "expected_phone": "+7 707 016 57 12",
+   "bad_phone": false
+  },
+  {
+   "row": 25,
+   "src": 40,
+   "is_duplicate": false,
+   "expected_name": "Тулеуов Аружан Ивановна",
+   "expected_phone": "+7 775 134 33 20",
+   "bad_phone": false
+  },
+  {
+   "row": 26,
+   "src": 225,
+   "is_duplicate": false,
+   "expected_name": "Серикбаев Максим Иванович",
+   "expected_phone": "+7 777 968 86 80",
+   "bad_phone": false
+  },
+  {
+   "row": 27,
+   "src": 7,
+   "is_duplicate": false,
+   "expected_name": "Ким Зарина Ерлановна",
+   "expected_phone": "+7 707 767 24 23",
+   "bad_phone": false
+  },
+  {
+   "row": 28,
+   "src": 226,
+   "is_duplicate": false,
+   "expected_name": "Омаров Артём Иванович",
+   "expected_phone": "+7 702 135 29 09",
+   "bad_phone": false
+  },
+  {
+   "row": 29,
+   "src": 121,
+   "is_duplicate": false,
+   "expected_name": "Петров Ртём Аскарович",
+   "expected_phone": "+7 747 770 05 41",
+   "bad_phone": false
+  },
+  {
+   "row": 30,
+   "src": 198,
+   "is_duplicate": false,
+   "expected_name": "Сулейменов Алихан Аскарович",
+   "expected_phone": "+7 778 304 69 90",
+   "bad_phone": false
+  },
+  {
+   "row": 31,
+   "src": 163,
+   "is_duplicate": false,
+   "expected_name": "Жумабаев Екатерина Бауыржановна",
+   "expected_phone": "+7 777 480 16 24",
+   "bad_phone": false
+  },
+  {
+   "row": 32,
+   "src": 142,
+   "is_duplicate": false,
+   "expected_name": "Оспанов Максим Ерланович",
+   "expected_phone": "+7 701 345 05 41",
+   "bad_phone": false
+  },
+  {
+   "row": 33,
+   "src": 106,
+   "is_duplicate": false,
+   "expected_name": "Тулеуов Максим Аскарович",
+   "expected_phone": "+7 702 116 15 28",
+   "bad_phone": false
+  },
+  {
+   "row": 34,
+   "src": 103,
+   "is_duplicate": false,
+   "expected_name": "Жумабаев Дана Аскаровна",
+   "expected_phone": "+7 775 921 24 99",
+   "bad_phone": false
+  },
+  {
+   "row": 35,
+   "src": 46,
+   "is_duplicate": false,
+   "expected_name": "Смагулов Асель Ивановна",
+   "expected_phone": "+7 777 603 66 90",
+   "bad_phone": false
+  },
+  {
+   "row": 36,
+   "src": 161,
+   "is_duplicate": false,
+   "expected_name": "Сулейменов Иван Серикович",
+   "expected_phone": "+7 707 259 53 27",
+   "bad_phone": false
+  },
+  {
+   "row": 37,
+   "src": 227,
+   "is_duplicate": false,
+   "expected_name": "Петров Бауыржан Аскарович",
+   "expected_phone": "+7 701 143 88 89",
+   "bad_phone": false
+  },
+  {
+   "row": 38,
+   "src": 59,
+   "is_duplicate": false,
+   "expected_name": "Тулеуов Санжар Серикович",
+   "expected_phone": "+7 777 014 36 34",
+   "bad_phone": false
+  },
+  {
+   "row": 39,
+   "src": 71,
+   "is_duplicate": false,
+   "expected_name": "Байжанов Алихан Иванович",
+   "expected_phone": "+7 747 013 99 04",
+   "bad_phone": false
+  },
+  {
+   "row": 40,
+   "src": 218,
+   "is_duplicate": false,
+   "expected_name": "Оспанов Дана Ивановна",
+   "expected_phone": "+7 775 604 66 18",
+   "bad_phone": false
+  },
+  {
+   "row": 41,
+   "src": 264,
+   "is_duplicate": false,
+   "expected_name": "Нурпеисов Томирис Аскаровна",
+   "expected_phone": "+7 778 635 36 54",
+   "bad_phone": false
+  },
+  {
+   "row": 42,
+   "src": 202,
+   "is_duplicate": false,
+   "expected_name": "Смагулов Айгерим Ивановна",
+   "expected_phone": "+7 707 204 89 96",
+   "bad_phone": false
+  },
+  {
+   "row": 43,
+   "src": 185,
+   "is_duplicate": false,
+   "expected_name": "Жумабаев Артём Бауыржанович",
+   "expected_phone": "+7 707 391 87 85",
+   "bad_phone": false
+  },
+  {
+   "row": 44,
+   "src": 165,
+   "is_duplicate": false,
+   "expected_name": "Омаров Артём Ерланович",
+   "expected_phone": "+7 702 216 55 85",
+   "bad_phone": false
+  },
+  {
+   "row": 45,
+   "src": 258,
+   "is_duplicate": false,
+   "expected_name": "Нурпеисов Тимур Аскарович",
+   "expected_phone": "+7 747 183 28 56",
+   "bad_phone": false
+  },
+  {
+   "row": 46,
+   "src": 110,
+   "is_duplicate": false,
+   "expected_name": "Нурпеисов Томирис Ивановна",
+   "expected_phone": "+7 776 120 18 36",
+   "bad_phone": false
+  },
+  {
+   "row": 47,
+   "src": 1,
+   "is_duplicate": false,
+   "expected_name": "Касымов Мадина Ивановна",
+   "expected_phone": "+7 701 838 63 79",
+   "bad_phone": false
+  },
+  {
+   "row": 48,
+   "src": 188,
+   "is_duplicate": false,
+   "expected_name": "Ахметов Мария Сериковна",
+   "expected_phone": "+7 747 064 03 91",
+   "bad_phone": false
+  },
+  {
+   "row": 49,
+   "src": 61,
+   "is_duplicate": false,
+   "expected_name": "Касымов Асель Аскаровна",
+   "expected_phone": "+7 778 233 74 98",
+   "bad_phone": false
+  },
+  {
+   "row": 50,
+   "src": 157,
+   "is_duplicate": false,
+   "expected_name": "Ким Аскар Аскарович",
+   "expected_phone": "+7 702 094 39 69",
+   "bad_phone": false
+  },
+  {
+   "row": 51,
+   "src": 253,
+   "is_duplicate": false,
+   "expected_name": "Серикбаев Томирис Аскаровна",
+   "expected_phone": "+7 776 565 23 41",
+   "bad_phone": false
+  },
+  {
+   "row": 52,
+   "src": 174,
+   "is_duplicate": false,
+   "expected_name": "Оспанов Бауыржан Серикович",
+   "expected_phone": "+7 775 240 41 57",
+   "bad_phone": false
+  },
+  {
+   "row": 53,
+   "src": 181,
+   "is_duplicate": false,
+   "expected_name": "Сулейменов Аружан Сериковна",
+   "expected_phone": "+7 776 851 61 22",
+   "bad_phone": false
+  },
+  {
+   "row": 54,
+   "src": 203,
+   "is_duplicate": false,
+   "expected_name": "Петров Мадина Сериковна",
+   "expected_phone": "+7 707 785 47 77",
+   "bad_phone": false
+  },
+  {
+   "row": 55,
+   "src": 90,
+   "is_duplicate": false,
+   "expected_name": "Касымов Дмитрий Нурланович",
+   "expected_phone": "+7 747 210 47 09",
+   "bad_phone": false
+  },
+  {
+   "row": 56,
+   "src": 183,
+   "is_duplicate": true,
+   "expected_name": "Петров Зарина Нурлановна",
+   "expected_phone": "+7 701 174 26 84",
+   "bad_phone": false
+  },
+  {
+   "row": 57,
+   "src": 89,
+   "is_duplicate": false,
+   "expected_name": "Сулейменов Аружан Сериковна",
+   "expected_phone": "+7 747 090 97 43",
+   "bad_phone": false
+  },
+  {
+   "row": 58,
+   "src": 145,
+   "is_duplicate": false,
+   "expected_name": "Байжанов Динара Нурлановна",
+   "expected_phone": "+7 777 570 59 64",
+   "bad_phone": false
+  },
+  {
+   "row": 59,
+   "src": 129,
+   "is_duplicate": false,
+   "expected_name": "Нурпеисов Данияр Нурланович",
+   "expected_phone": "+7 705 706 53 79",
+   "bad_phone": false
+  },
+  {
+   "row": 60,
+   "src": 64,
+   "is_duplicate": false,
+   "expected_name": "Ахметов Алия Сериковна",
+   "expected_phone": "+7 702 167 19 02",
+   "bad_phone": false
+  },
+  {
+   "row": 61,
+   "src": 206,
+   "is_duplicate": false,
+   "expected_name": "Тулеуов Иван Серикович",
+   "expected_phone": "+7 777 008 86 00",
+   "bad_phone": false
+  },
+  {
+   "row": 62,
+   "src": 271,
+   "is_duplicate": false,
+   "expected_name": "Петров Динара Бауыржановна",
+   "expected_phone": "+7 775 574 31 32",
+   "bad_phone": false
+  },
+  {
+   "row": 63,
+   "src": 156,
+   "is_duplicate": false,
+   "expected_name": "Ким Артём Аскарович",
+   "expected_phone": "+7 778 299 22 99",
+   "bad_phone": false
+  },
+  {
+   "row": 64,
+   "src": 250,
+   "is_duplicate": false,
+   "expected_name": "Серикбаев Томирис Ивановна",
+   "expected_phone": "+7 707 870 05 16",
+   "bad_phone": false
+  },
+  {
+   "row": 65,
+   "src": 138,
+   "is_duplicate": false,
+   "expected_name": "Ким Динаа Нурлановна",
+   "expected_phone": "+7 702 851 88 88",
+   "bad_phone": false
+  },
+  {
+   "row": 66,
+   "src": 143,
+   "is_duplicate": false,
+   "expected_name": "Смагулов Зарина Сериковна",
+   "expected_phone": "+7 776 527 75 84",
+   "bad_phone": false
+  },
+  {
+   "row": 67,
+   "src": 27,
+   "is_duplicate": false,
+   "expected_name": "Оспанов Тимур Бауыржанович",
+   "expected_phone": "+7 702 241 18 24",
+   "bad_phone": false
+  },
+  {
+   "row": 68,
+   "src": 116,
+   "is_duplicate": false,
+   "expected_name": "Ким Бауыржан Бауыржанович",
+   "expected_phone": "+7 776 416 05 29",
+   "bad_phone": false
+  },
+  {
+   "row": 69,
+   "src": 180,
+   "is_duplicate": false,
+   "expected_name": "Омаров Дана Ерлановна",
+   "expected_phone": "+7 705 742 05 49",
+   "bad_phone": false
+  },
+  {
+   "row": 70,
+   "src": 190,
+   "is_duplicate": false,
+   "expected_name": "Смагулов Анна Сериковна",
+   "expected_phone": null,
+   "bad_phone": true
+  },
+  {
+   "row": 71,
+   "src": 126,
+   "is_duplicate": false,
+   "expected_name": "Байжанов Дмитрий Серикович",
+   "expected_phone": "+7 705 914 86 52",
+   "bad_phone": false
+  },
+  {
+   "row": 72,
+   "src": 92,
+   "is_duplicate": false,
+   "expected_name": "Иванов Максим Ерланович",
+   "expected_phone": "+7 775 171 23 68",
+   "bad_phone": false
+  },
+  {
+   "row": 73,
+   "src": 41,
+   "is_duplicate": false,
+   "expected_name": "Жумабаев Екатерина Аскаровна",
+   "expected_phone": "+7 777 693 67 63",
+   "bad_phone": false
+  },
+  {
+   "row": 74,
+   "src": 56,
+   "is_duplicate": false,
+   "expected_name": "Сулейменов Зарина Ивановна",
+   "expected_phone": "+7 747 531 47 37",
+   "bad_phone": false
+  },
+  {
+   "row": 75,
+   "src": 255,
+   "is_duplicate": false,
+   "expected_name": "Ахметов Мадина Сериковна",
+   "expected_phone": "+7 776 137 91 80",
+   "bad_phone": false
+  },
+  {
+   "row": 76,
+   "src": 136,
+   "is_duplicate": true,
+   "expected_name": "Омаров Алия Нурлановна",
+   "expected_phone": "+7 747 103 69 71",
+   "bad_phone": false
+  },
+  {
+   "row": 77,
+   "src": 208,
+   "is_duplicate": false,
+   "expected_name": "Иванов Алихан Ерланович",
+   "expected_phone": "+7 776 156 79 33",
+   "bad_phone": false
+  },
+  {
+   "row": 78,
+   "src": 172,
+   "is_duplicate": false,
+   "expected_name": "Нурпеисов Анна Ивановна",
+   "expected_phone": "+7 775 854 97 33",
+   "bad_phone": false
+  },
+  {
+   "row": 79,
+   "src": 248,
+   "is_duplicate": false,
+   "expected_name": "Сулейменов Томирис Сериковна",
+   "expected_phone": "+7 777 063 24 24",
+   "bad_phone": false
+  },
+  {
+   "row": 80,
+   "src": 98,
+   "is_duplicate": false,
+   "expected_name": "Касымов Аружан Бауыржановна",
+   "expected_phone": "+7 701 053 29 31",
+   "bad_phone": false
+  },
+  {
+   "row": 81,
+   "src": 229,
+   "is_duplicate": false,
+   "expected_name": "Байжанов Томирис Ерлановна",
+   "expected_phone": "+7 747 573 87 57",
+   "bad_phone": false
+  },
+  {
+   "row": 82,
+   "src": 181,
+   "is_duplicate": true,
+   "expected_name": "Сулейменов Аружан Сериковна",
+   "expected_phone": "+7 776 851 61 22",
+   "bad_phone": false
+  },
+  {
+   "row": 83,
+   "src": 213,
+   "is_duplicate": false,
+   "expected_name": "Нурпеисов Санжар Бауыржанович",
+   "expected_phone": "+7 702 850 16 31",
+   "bad_phone": false
+  },
+  {
+   "row": 84,
+   "src": 2,
+   "is_duplicate": false,
+   "expected_name": "Ахметов Данияр Бауыржанович",
+   "expected_phone": "+7 776 542 35 11",
+   "bad_phone": false
+  },
+  {
+   "row": 85,
+   "src": 265,
+   "is_duplicate": false,
+   "expected_name": "Серикбаев Артём Бауыржанович",
+   "expected_phone": "+7 701 238 06 17",
+   "bad_phone": false
+  },
+  {
+   "row": 86,
+   "src": 81,
+   "is_duplicate": false,
+   "expected_name": "Тулеуов Аружан Нурлановна",
+   "expected_phone": "+7 777 028 95 17",
+   "bad_phone": false
+  },
+  {
+   "row": 87,
+   "src": 167,
+   "is_duplicate": false,
+   "expected_name": "Оспанов Данияр Ерланович",
+   "expected_phone": "+7 775 269 49 58",
+   "bad_phone": false
+  },
+  {
+   "row": 88,
+   "src": 276,
+   "is_duplicate": false,
+   "expected_name": "Сулейменов Нурлан Аскарович",
+   "expected_phone": "+7 702 372 15 10",
+   "bad_phone": false
+  },
+  {
+   "row": 89,
+   "src": 151,
+   "is_duplicate": false,
+   "expected_name": "Байжанов Санжар Бауыржанович",
+   "expected_phone": "+7 705 583 13 23",
+   "bad_phone": false
+  },
+  {
+   "row": 90,
+   "src": 148,
+   "is_duplicate": false,
+   "expected_name": "Ким Данияр Иванович",
+   "expected_phone": "+7 775 654 31 02",
+   "bad_phone": false
+  },
+  {
+   "row": 91,
+   "src": 50,
+   "is_duplicate": false,
+   "expected_name": "Петров Динара Ерлановна",
+   "expected_phone": null,
+   "bad_phone": true
+  },
+  {
+   "row": 92,
+   "src": 158,
+   "is_duplicate": false,
+   "expected_name": "Тулеуов Мария Ерлановна",
+   "expected_phone": "+7 747 736 47 10",
+   "bad_phone": false
+  },
+  {
+   "row": 93,
+   "src": 204,
+   "is_duplicate": false,
+   "expected_name": "Петров Данияр Нурланович",
+   "expected_phone": "+7 778 728 08 01",
+   "bad_phone": false
+  },
+  {
+   "row": 94,
+   "src": 267,
+   "is_duplicate": false,
+   "expected_name": "Петров Екатерина Сериковна",
+   "expected_phone": "+7 707 832 06 03",
+   "bad_phone": false
+  },
+  {
+   "row": 95,
+   "src": 266,
+   "is_duplicate": false,
+   "expected_name": "Иванов Алихан Аскарович",
+   "expected_phone": "+7 778 705 34 94",
+   "bad_phone": false
+  },
+  {
+   "row": 96,
+   "src": 102,
+   "is_duplicate": false,
+   "expected_name": "Ким Айгерим Бауыржановна",
+   "expected_phone": "+7 778 470 07 66",
+   "bad_phone": false
+  },
+  {
+   "row": 97,
+   "src": 79,
+   "is_duplicate": false,
+   "expected_name": "Иванов Екатерина Ивановна",
+   "expected_phone": "+7 777 278 75 58",
+   "bad_phone": false
+  },
+  {
+   "row": 98,
+   "src": 124,
+   "is_duplicate": false,
+   "expected_name": "Нурпеисов Алихан Ерланович",
+   "expected_phone": "+7 747 665 90 51",
+   "bad_phone": false
+  },
+  {
+   "row": 99,
+   "src": 232,
+   "is_duplicate": false,
+   "expected_name": "Ким Мадина Сериковна",
+   "expected_phone": "+7 776 603 34 19",
+   "bad_phone": false
+  },
+  {
+   "row": 100,
+   "src": 35,
+   "is_duplicate": false,
+   "expected_name": "Иванов Аскар Аскарович",
+   "expected_phone": "+7 776 556 98 16",
+   "bad_phone": false
+  },
+  {
+   "row": 101,
+   "src": 123,
+   "is_duplicate": false,
+   "expected_name": "Ахметов Анна Аскаровна",
+   "expected_phone": "+7 775 182 03 77",
+   "bad_phone": false
+  },
+  {
+   "row": 102,
+   "src": 4,
+   "is_duplicate": false,
+   "expected_name": "Ким Алихан Иванович",
+   "expected_phone": "+7 707 103 41 31",
+   "bad_phone": false
+  },
+  {
+   "row": 103,
+   "src": 162,
+   "is_duplicate": false,
+   "expected_name": "Иванов Анна Аскаровна",
+   "expected_phone": "+7 702 687 33 95",
+   "bad_phone": false
+  },
+  {
+   "row": 104,
+   "src": 77,
+   "is_duplicate": false,
+   "expected_name": "Серикбаев Аружан Нурлановна",
+   "expected_phone": "+7 777 484 67 73",
+   "bad_phone": false
+  },
+  {
+   "row": 105,
+   "src": 73,
+   "is_duplicate": false,
+   "expected_name": "Петров Асель Бауыржановна",
+   "expected_phone": "+7 702 256 74 68",
+   "bad_phone": false
+  },
+  {
+   "row": 106,
+   "src": 62,
+   "is_duplicate": false,
+   "expected_name": "Серикбаев Мадина Ерлановна",
+   "expected_phone": "+7 707 524 08 24",
+   "bad_phone": false
+  },
+  {
+   "row": 107,
+   "src": 154,
+   "is_duplicate": false,
+   "expected_name": "Омаров Артём Бауыржанович",
+   "expected_phone": "+7 705 268 01 82",
+   "bad_phone": false
+  },
+  {
+   "row": 108,
+   "src": 219,
+   "is_duplicate": false,
+   "expected_name": "Нурпеисов Дмитрий Серикович",
+   "expected_phone": "+7 705 244 47 21",
+   "bad_phone": false
+  },
+  {
+   "row": 109,
+   "src": 33,
+   "is_duplicate": false,
+   "expected_name": "Сулейменов Максим Нурланович",
+   "expected_phone": "+7 707 754 33 03",
+   "bad_phone": false
+  },
+  {
+   "row": 110,
+   "src": 112,
+   "is_duplicate": false,
+   "expected_name": "Иванов Максим Бауыржанович",
+   "expected_phone": "+7 776 797 64 38",
+   "bad_phone": false
+  },
+  {
+   "row": 111,
+   "src": 149,
+   "is_duplicate": false,
+   "expected_name": "Оспанов Нурлан Ерланович",
+   "expected_phone": "+7 747 739 47 31",
+   "bad_phone": false
+  },
+  {
+   "row": 112,
+   "src": 164,
+   "is_duplicate": false,
+   "expected_name": "Петров Аскар Серикович",
+   "expected_phone": "+7 701 983 58 41",
+   "bad_phone": false
+  },
+  {
+   "row": 113,
+   "src": 198,
+   "is_duplicate": true,
+   "expected_name": "Сулейменов Алиханаскарович",
+   "expected_phone": "+7 778 304 69 90",
+   "bad_phone": false
+  },
+  {
+   "row": 114,
+   "src": 36,
+   "is_duplicate": false,
+   "expected_name": "Ахметов Зарина Сериковна",
+   "expected_phone": "+7 701 883 56 15",
+   "bad_phone": false
+  },
+  {
+   "row": 115,
+   "src": 234,
+   "is_duplicate": false,
+   "expected_name": "Смагулов Екатерина Аскаровна",
+   "expected_phone": "+7 775 579 24 99",
+   "bad_phone": false
+  },
+  {
+   "row": 116,
+   "src": 187,
+   "is_duplicate": false,
+   "expected_name": "Касымов Зарина Ивановна",
+   "expected_phone": "+7 777 187 07 28",
+   "bad_phone": false
+  },
+  {
+   "row": 117,
+   "src": 134,
+   "is_duplicate": false,
+   "expected_name": "Петров Ерлан Аскарович",
+   "expected_phone": "+7 775 152 20 47",
+   "bad_phone": false
+  },
+  {
+   "row": 118,
+   "src": 123,
+   "is_duplicate": true,
+   "expected_name": "Ахметов Анна Аскаровна",
+   "expected_phone": "+7 775 182 03 77",
+   "bad_phone": false
+  },
+  {
+   "row": 119,
+   "src": 273,
+   "is_duplicate": false,
+   "expected_name": "Сулейменов Дана Аскаровна",
+   "expected_phone": "+7 705 490 35 21",
+   "bad_phone": false
+  },
+  {
+   "row": 120,
+   "src": 118,
+   "is_duplicate": false,
+   "expected_name": "Касымов Алихан Нурланович",
+   "expected_phone": "+7 702 818 83 55",
+   "bad_phone": false
+  },
+  {
+   "row": 121,
+   "src": 235,
+   "is_duplicate": false,
+   "expected_name": "Петров Нурлан Нурланович",
+   "expected_phone": "+7 747 125 28 66",
+   "bad_phone": false
+  },
+  {
+   "row": 122,
+   "src": 194,
+   "is_duplicate": false,
+   "expected_name": "Иванов Мадина Бауыржановна",
+   "expected_phone": "+7 775 995 34 28",
+   "bad_phone": false
+  },
+  {
+   "row": 123,
+   "src": 13,
+   "is_duplicate": false,
+   "expected_name": "Серикбав Нурлан Бауыржанович",
+   "expected_phone": "+7 777 182 27 82",
+   "bad_phone": false
+  },
+  {
+   "row": 124,
+   "src": 223,
+   "is_duplicate": false,
+   "expected_name": "Иванов Динара Ерлановна",
+   "expected_phone": "+7 702 939 82 80",
+   "bad_phone": false
+  },
+  {
+   "row": 125,
+   "src": 239,
+   "is_duplicate": false,
+   "expected_name": "Оспанов Алия Нурлановна",
+   "expected_phone": "+7 777 978 81 91",
+   "bad_phone": false
+  },
+  {
+   "row": 126,
+   "src": 18,
+   "is_duplicate": false,
+   "expected_name": "Тулеуов Нурлан Аскарович",
+   "expected_phone": "+7 776 513 33 87",
+   "bad_phone": false
+  },
+  {
+   "row": 127,
+   "src": 19,
+   "is_duplicate": false,
+   "expected_name": "Иванов Анна Нурлановна",
+   "expected_phone": "+7 702 781 08 01",
+   "bad_phone": false
+  },
+  {
+   "row": 128,
+   "src": 269,
+   "is_duplicate": false,
+   "expected_name": "Ахметов Томирис Бауыржановна",
+   "expected_phone": "+7 747 103 86 57",
+   "bad_phone": false
+  },
+  {
+   "row": 129,
+   "src": 28,
+   "is_duplicate": false,
+   "expected_name": "Байжанов Алихан Нурланович",
+   "expected_phone": "+7 747 874 01 64",
+   "bad_phone": false
+  },
+  {
+   "row": 130,
+   "src": 166,
+   "is_duplicate": false,
+   "expected_name": "Оспанов Динара Ивановна",
+   "expected_phone": "+7 701 002 57 87",
+   "bad_phone": false
+  },
+  {
+   "row": 131,
+   "src": 3,
+   "is_duplicate": false,
+   "expected_name": "Сулейменов Асель Ивановна",
+   "expected_phone": "+7 747 078 16 18",
+   "bad_phone": false
+  },
+  {
+   "row": 132,
+   "src": 117,
+   "is_duplicate": false,
+   "expected_name": "Петров Нурлан Серикович",
+   "expected_phone": "+7 702 369 68 16",
+   "bad_phone": false
+  },
+  {
+   "row": 133,
+   "src": 70,
+   "is_duplicate": false,
+   "expected_name": "Байжанов Алия Бауыржановна",
+   "expected_phone": "+7 776 488 77 19",
+   "bad_phone": false
+  },
+  {
+   "row": 134,
+   "src": 277,
+   "is_duplicate": false,
+   "expected_name": "Ким Динара Бауыржановна",
+   "expected_phone": "+7 776 706 62 53",
+   "bad_phone": false
+  },
+  {
+   "row": 135,
+   "src": 158,
+   "is_duplicate": true,
+   "expected_name": "Тулеуов Мария Ерлановна",
+   "expected_phone": "+7 747 736 47 10",
+   "bad_phone": false
+  },
+  {
+   "row": 136,
+   "src": 168,
+   "is_duplicate": false,
+   "expected_name": "Байжанов Иван Ерланович",
+   "expected_phone": "+7 777 055 16 94",
+   "bad_phone": false
+  },
+  {
+   "row": 137,
+   "src": 277,
+   "is_duplicate": true,
+   "expected_name": "Ким Динара Бауыржановна",
+   "expected_phone": "+7 776 706 62 53",
+   "bad_phone": false
+  },
+  {
+   "row": 138,
+   "src": 274,
+   "is_duplicate": false,
+   "expected_name": "Смагулов Артём Аскарович",
+   "expected_phone": "+7 747 420 67 88",
+   "bad_phone": false
+  },
+  {
+   "row": 139,
+   "src": 81,
+   "is_duplicate": true,
+   "expected_name": "Тулеуов Аружан Нурлановна",
+   "expected_phone": "+7 777 028 95 17",
+   "bad_phone": false
+  },
+  {
+   "row": 140,
+   "src": 66,
+   "is_duplicate": false,
+   "expected_name": "Жумабаев Алия Ивановна",
+   "expected_phone": "+7 776 499 09 13",
+   "bad_phone": false
+  },
+  {
+   "row": 141,
+   "src": 152,
+   "is_duplicate": false,
+   "expected_name": "Оспанов Екатерина Ерлановна",
+   "expected_phone": null,
+   "bad_phone": true
+  },
+  {
+   "row": 142,
+   "src": 217,
+   "is_duplicate": false,
+   "expected_name": "Серикбаев Данияр Аскарович",
+   "expected_phone": "+7 705 678 88 61",
+   "bad_phone": false
+  },
+  {
+   "row": 143,
+   "src": 111,
+   "is_duplicate": false,
+   "expected_name": "Нурпеисов Асель Ерлановна",
+   "expected_phone": "+7 775 991 02 29",
+   "bad_phone": false
+  },
+  {
+   "row": 144,
+   "src": 159,
+   "is_duplicate": false,
+   "expected_name": "Жумабаев Анна Нурлановна",
+   "expected_phone": "+7 775 925 55 62",
+   "bad_phone": false
+  },
+  {
+   "row": 145,
+   "src": 108,
+   "is_duplicate": false,
+   "expected_name": "Оспанов Мадина Нурлановна",
+   "expected_phone": "+7 777 315 85 14",
+   "bad_phone": false
+  },
+  {
+   "row": 146,
+   "src": 272,
+   "is_duplicate": false,
+   "expected_name": "Серикбаев Томирис Сериковна",
+   "expected_phone": "+7 777 561 85 37",
+   "bad_phone": false
+  },
+  {
+   "row": 147,
+   "src": 32,
+   "is_duplicate": false,
+   "expected_name": "Омаров Данияр Серикович",
+   "expected_phone": "+7 701 256 34 21",
+   "bad_phone": false
+  },
+  {
+   "row": 148,
+   "src": 49,
+   "is_duplicate": false,
+   "expected_name": "Ахметов Нурлан Бауыржанович",
+   "expected_phone": "+7 776 272 04 65",
+   "bad_phone": false
+  },
+  {
+   "row": 149,
+   "src": 54,
+   "is_duplicate": false,
+   "expected_name": "Омаров Иван Аскарович",
+   "expected_phone": "+7 775 865 18 50",
+   "bad_phone": false
+  },
+  {
+   "row": 150,
+   "src": 42,
+   "is_duplicate": false,
+   "expected_name": "Ахметов Нурлан Серикович",
+   "expected_phone": "+7 707 287 08 31",
+   "bad_phone": false
+  },
+  {
+   "row": 151,
+   "src": 44,
+   "is_duplicate": false,
+   "expected_name": "Байжанов Максим Серикович",
+   "expected_phone": "+7 747 348 73 47",
+   "bad_phone": false
+  },
+  {
+   "row": 152,
+   "src": 191,
+   "is_duplicate": false,
+   "expected_name": "Байжанов Ерлан Аскарович",
+   "expected_phone": "+7 701 478 68 63",
+   "bad_phone": false
+  },
+  {
+   "row": 153,
+   "src": 30,
+   "is_duplicate": false,
+   "expected_name": "Байжанов Данияр Иванович",
+   "expected_phone": "+7 701 598 26 20",
+   "bad_phone": false
+  },
+  {
+   "row": 154,
+   "src": 268,
+   "is_duplicate": false,
+   "expected_name": "Сулейменов Зарина Аскаровна",
+   "expected_phone": "+7 775 064 13 83",
+   "bad_phone": false
+  },
+  {
+   "row": 155,
+   "src": 155,
+   "is_duplicate": false,
+   "expected_name": "Петров Зарина Нурлановна",
+   "expected_phone": "+7 775 841 43 84",
+   "bad_phone": false
+  },
+  {
+   "row": 156,
+   "src": 132,
+   "is_duplicate": false,
+   "expected_name": "Оспанов Нурлан Бауыржанович",
+   "expected_phone": "+7 778 141 24 78",
+   "bad_phone": false
+  },
+  {
+   "row": 157,
+   "src": 212,
+   "is_duplicate": false,
+   "expected_name": "Байжанов Бауыржан Аскарович",
+   "expected_phone": "+7 747 293 96 85",
+   "bad_phone": false
+  },
+  {
+   "row": 158,
+   "src": 128,
+   "is_duplicate": false,
+   "expected_name": "Нурпеисов Томирис Аскаровна",
+   "expected_phone": "+7 747 188 80 59",
+   "bad_phone": false
+  },
+  {
+   "row": 159,
+   "src": 8,
+   "is_duplicate": false,
+   "expected_name": "Байжанов Иван Серикович",
+   "expected_phone": "+7 776 532 87 10",
+   "bad_phone": false
+  },
+  {
+   "row": 160,
+   "src": 205,
+   "is_duplicate": false,
+   "expected_name": "Смагулов Данияр Бауыржанович",
+   "expected_phone": "+7 707 120 38 75",
+   "bad_phone": false
+  },
+  {
+   "row": 161,
+   "src": 256,
+   "is_duplicate": false,
+   "expected_name": "Нурпеисов Бауыржан Иванович",
+   "expected_phone": "+7 776 582 71 09",
+   "bad_phone": false
+  },
+  {
+   "row": 162,
+   "src": 238,
+   "is_duplicate": false,
+   "expected_name": "Жумабаев Динара Бауыржановна",
+   "expected_phone": "+7 777 721 90 34",
+   "bad_phone": false
+  },
+  {
+   "row": 163,
+   "src": 199,
+   "is_duplicate": false,
+   "expected_name": "Омаров Екатерина Бауыржановна",
+   "expected_phone": "+7 778 373 54 03",
+   "bad_phone": false
+  },
+  {
+   "row": 164,
+   "src": 237,
+   "is_duplicate": false,
+   "expected_name": "Жумабаев Екатерина Аскаровна",
+   "expected_phone": "+7 775 072 36 88",
+   "bad_phone": false
+  },
+  {
+   "row": 165,
+   "src": 233,
+   "is_duplicate": false,
+   "expected_name": "Оспанов Данияр Ерланович",
+   "expected_phone": "+7 775 371 47 85",
+   "bad_phone": false
+  },
+  {
+   "row": 166,
+   "src": 209,
+   "is_duplicate": false,
+   "expected_name": "Сулейменов Нурлан Бауыржанович",
+   "expected_phone": "+7 701 166 68 70",
+   "bad_phone": false
+  },
+  {
+   "row": 167,
+   "src": 137,
+   "is_duplicate": false,
+   "expected_name": "Жумабаев Иван Иванович",
+   "expected_phone": "+7 701 893 24 60",
+   "bad_phone": false
+  },
+  {
+   "row": 168,
+   "src": 126,
+   "is_duplicate": true,
+   "expected_name": "Байжано Дмитрий Серикович",
+   "expected_phone": "+7 705 914 86 52",
+   "bad_phone": false
+  },
+  {
+   "row": 169,
+   "src": 270,
+   "is_duplicate": false,
+   "expected_name": "Оспанов Данияр Бауыржанович",
+   "expected_phone": null,
+   "bad_phone": true
+  },
+  {
+   "row": 170,
+   "src": 143,
+   "is_duplicate": true,
+   "expected_name": "Смагулв Зарина Сериковна",
+   "expected_phone": "+7 776 527 75 84",
+   "bad_phone": false
+  },
+  {
+   "row": 171,
+   "src": 182,
+   "is_duplicate": false,
+   "expected_name": "Касымов Айгерим Ерлановна",
+   "expected_phone": "+7 776 374 54 99",
+   "bad_phone": false
+  },
+  {
+   "row": 172,
+   "src": 246,
+   "is_duplicate": false,
+   "expected_name": "Жумабаев Дмитрий Бауыржанович",
+   "expected_phone": "+7 775 186 36 37",
+   "bad_phone": false
+  },
+  {
+   "row": 173,
+   "src": 58,
+   "is_duplicate": false,
+   "expected_name": "Байжанов Тимур Иванович",
+   "expected_phone": "+7 701 831 36 78",
+   "bad_phone": false
+  },
+  {
+   "row": 174,
+   "src": 273,
+   "is_duplicate": true,
+   "expected_name": "Сулейменов Дана Аскаровна",
+   "expected_phone": "+7 705 490 35 21",
+   "bad_phone": false
+  },
+  {
+   "row": 175,
+   "src": 105,
+   "is_duplicate": false,
+   "expected_name": "Касымов Динара Ерлановна",
+   "expected_phone": "+7 777 661 56 54",
+   "bad_phone": false
+  },
+  {
+   "row": 176,
+   "src": 242,
+   "is_duplicate": false,
+   "expected_name": "Касымов Мадина Аскаровна",
+   "expected_phone": "+7 775 849 82 54",
+   "bad_phone": false
+  },
+  {
+   "row": 177,
+   "src": 88,
+   "is_duplicate": false,
+   "expected_name": "Иванов Мадина Сериковна",
+   "expected_phone": "+7 777 136 95 94",
+   "bad_phone": false
+  },
+  {
+   "row": 178,
+   "src": 28,
+   "is_duplicate": true,
+   "expected_name": "Байжанов Алихан Нуранович",
+   "expected_phone": "+7 747 874 01 64",
+   "bad_phone": false
+  },
+  {
+   "row": 179,
+   "src": 21,
+   "is_duplicate": false,
+   "expected_name": "Байжанов Мария Бауыржановна",
+   "expected_phone": "+7 777 234 30 98",
+   "bad_phone": false
+  },
+  {
+   "row": 180,
+   "src": 216,
+   "is_duplicate": false,
+   "expected_name": "Омаров Аружан Нурлановна",
+   "expected_phone": "+7 776 551 10 47",
+   "bad_phone": false
+  },
+  {
+   "row": 181,
+   "src": 170,
+   "is_duplicate": false,
+   "expected_name": "Касымов Аскар Иванович",
+   "expected_phone": "+7 702 307 56 26",
+   "bad_phone": false
+  },
+  {
+   "row": 182,
+   "src": 260,
+   "is_duplicate": false,
+   "expected_name": "Ким Айгерим Ерлановна",
+   "expected_phone": "+7 705 102 02 75",
+   "bad_phone": false
+  },
+  {
+   "row": 183,
+   "src": 263,
+   "is_duplicate": false,
+   "expected_name": "Иванов Дана Ивановна",
+   "expected_phone": "+7 702 380 00 30",
+   "bad_phone": false
+  },
+  {
+   "row": 184,
+   "src": 259,
+   "is_duplicate": false,
+   "expected_name": "Сулейменов Дмитрий Бауыржанович",
+   "expected_phone": "+7 702 463 03 16",
+   "bad_phone": false
+  },
+  {
+   "row": 185,
+   "src": 144,
+   "is_duplicate": false,
+   "expected_name": "Серикбаев Бауыржан Иванович",
+   "expected_phone": "+7 705 845 11 54",
+   "bad_phone": false
+  },
+  {
+   "row": 186,
+   "src": 68,
+   "is_duplicate": false,
+   "expected_name": "Касымов Алия Бауыржановна",
+   "expected_phone": "+7 747 713 49 36",
+   "bad_phone": false
+  },
+  {
+   "row": 187,
+   "src": 57,
+   "is_duplicate": false,
+   "expected_name": "Смагулов Алихан Аскарович",
+   "expected_phone": "+7 777 527 35 45",
+   "bad_phone": false
+  },
+  {
+   "row": 188,
+   "src": 189,
+   "is_duplicate": false,
+   "expected_name": "Байжанов Дана Ивановна",
+   "expected_phone": "+7 701 170 46 22",
+   "bad_phone": false
+  },
+  {
+   "row": 189,
+   "src": 119,
+   "is_duplicate": false,
+   "expected_name": "Нурпеисов Алия Нурлановна",
+   "expected_phone": "+7 705 921 27 79",
+   "bad_phone": false
+  },
+  {
+   "row": 190,
+   "src": 112,
+   "is_duplicate": true,
+   "expected_name": "Иванов Максим Бауыржанович",
+   "expected_phone": "+7 776 797 64 38",
+   "bad_phone": false
+  },
+  {
+   "row": 191,
+   "src": 201,
+   "is_duplicate": false,
+   "expected_name": "Тулеуов Асель Ерлановна",
+   "expected_phone": "+7 747 587 71 75",
+   "bad_phone": false
+  },
+  {
+   "row": 192,
+   "src": 11,
+   "is_duplicate": false,
+   "expected_name": "Омаров Данияр Иванович",
+   "expected_phone": "+7 702 489 32 52",
+   "bad_phone": false
+  },
+  {
+   "row": 193,
+   "src": 114,
+   "is_duplicate": false,
+   "expected_name": "Касымов Томирис Ерлановна",
+   "expected_phone": "+7 747 510 76 22",
+   "bad_phone": false
+  },
+  {
+   "row": 194,
+   "src": 196,
+   "is_duplicate": false,
+   "expected_name": "Смагулов Данияр Ерланович",
+   "expected_phone": "+7 776 287 33 42",
+   "bad_phone": false
+  },
+  {
+   "row": 195,
+   "src": 195,
+   "is_duplicate": false,
+   "expected_name": "Иванов Айгерим Ивановна",
+   "expected_phone": "+7 705 687 05 68",
+   "bad_phone": false
+  },
+  {
+   "row": 196,
+   "src": 97,
+   "is_duplicate": false,
+   "expected_name": "Касымов Асель Аскаровна",
+   "expected_phone": "+7 775 850 64 31",
+   "bad_phone": false
+  },
+  {
+   "row": 197,
+   "src": 94,
+   "is_duplicate": false,
+   "expected_name": "Жумабаев Аскар Иванович",
+   "expected_phone": "+7 778 593 17 46",
+   "bad_phone": false
+  },
+  {
+   "row": 198,
+   "src": 262,
+   "is_duplicate": false,
+   "expected_name": "Иванов Санжар Иванович",
+   "expected_phone": "+7 702 778 50 79",
+   "bad_phone": false
+  },
+  {
+   "row": 199,
+   "src": 99,
+   "is_duplicate": false,
+   "expected_name": "Касымов Мадина Ерлановна",
+   "expected_phone": "+7 705 904 22 84",
+   "bad_phone": false
+  },
+  {
+   "row": 200,
+   "src": 139,
+   "is_duplicate": false,
+   "expected_name": "Сулейменов Анна Аскаровна",
+   "expected_phone": "+7 776 540 51 53",
+   "bad_phone": false
+  },
+  {
+   "row": 201,
+   "src": 164,
+   "is_duplicate": true,
+   "expected_name": "Петров Аскар Серикович",
+   "expected_phone": "+7 701 983 58 41",
+   "bad_phone": false
+  },
+  {
+   "row": 202,
+   "src": 23,
+   "is_duplicate": false,
+   "expected_name": "Тулеуов Ерлан Серикович",
+   "expected_phone": "+7 702 939 90 91",
+   "bad_phone": false
+  },
+  {
+   "row": 203,
+   "src": 241,
+   "is_duplicate": false,
+   "expected_name": "Петров Дана Сериковна",
+   "expected_phone": "+7 702 339 59 62",
+   "bad_phone": false
+  },
+  {
+   "row": 204,
+   "src": 221,
+   "is_duplicate": false,
+   "expected_name": "Иванов Айгерим Сериковна",
+   "expected_phone": "+7 775 965 75 69",
+   "bad_phone": false
+  },
+  {
+   "row": 205,
+   "src": 230,
+   "is_duplicate": false,
+   "expected_name": "Байжанов Анна Ерлановна",
+   "expected_phone": "+7 702 401 05 12",
+   "bad_phone": false
+  },
+  {
+   "row": 206,
+   "src": 120,
+   "is_duplicate": false,
+   "expected_name": "Ким Аружан Бауыржановна",
+   "expected_phone": "+7 775 527 17 74",
+   "bad_phone": false
+  },
+  {
+   "row": 207,
+   "src": 101,
+   "is_duplicate": false,
+   "expected_name": "Смагулов Мария Аскаровна",
+   "expected_phone": "+7 702 775 89 17",
+   "bad_phone": false
+  },
+  {
+   "row": 208,
+   "src": 200,
+   "is_duplicate": false,
+   "expected_name": "Серикбаев Санжар Серикович",
+   "expected_phone": "+7 707 936 38 54",
+   "bad_phone": false
+  },
+  {
+   "row": 209,
+   "src": 78,
+   "is_duplicate": false,
+   "expected_name": "Смагулов Ерлан Иванович",
+   "expected_phone": "+7 778 214 65 84",
+   "bad_phone": false
+  },
+  {
+   "row": 210,
+   "src": 29,
+   "is_duplicate": false,
+   "expected_name": "Омаров Томирис Бауыржановна",
+   "expected_phone": "+7 747 278 68 01",
+   "bad_phone": false
+  },
+  {
+   "row": 211,
+   "src": 162,
+   "is_duplicate": true,
+   "expected_name": "Иванов Аннааскаровна",
+   "expected_phone": "+7 702 687 33 95",
+   "bad_phone": false
+  },
+  {
+   "row": 212,
+   "src": 20,
+   "is_duplicate": false,
+   "expected_name": "Жумабаев Анна Нурлановна",
+   "expected_phone": "+7 776 026 06 47",
+   "bad_phone": false
+  },
+  {
+   "row": 213,
+   "src": 74,
+   "is_duplicate": false,
+   "expected_name": "Петров Алия Ерлановна",
+   "expected_phone": "+7 702 680 87 60",
+   "bad_phone": false
+  },
+  {
+   "row": 214,
+   "src": 271,
+   "is_duplicate": true,
+   "expected_name": "Петров Динара Бауыржановна",
+   "expected_phone": "+7 775 574 31 32",
+   "bad_phone": false
+  },
+  {
+   "row": 215,
+   "src": 43,
+   "is_duplicate": false,
+   "expected_name": "Жумабаев Аружан Ивановна",
+   "expected_phone": null,
+   "bad_phone": true
+  },
+  {
+   "row": 216,
+   "src": 251,
+   "is_duplicate": false,
+   "expected_name": "Касымов Динара Аскаровна",
+   "expected_phone": "+7 702 155 42 62",
+   "bad_phone": false
+  },
+  {
+   "row": 217,
+   "src": 6,
+   "is_duplicate": false,
+   "expected_name": "Смагулов Алия Бауыржановна",
+   "expected_phone": "+7 778 350 30 56",
+   "bad_phone": false
+  },
+  {
+   "row": 218,
+   "src": 244,
+   "is_duplicate": false,
+   "expected_name": "Сулейменов Ерлан Бауыржанович",
+   "expected_phone": "+7 776 729 46 67",
+   "bad_phone": false
+  },
+  {
+   "row": 219,
+   "src": 176,
+   "is_duplicate": true,
+   "expected_name": "Оспнов Мадина Бауыржановна",
+   "expected_phone": "+7 707 016 57 12",
+   "bad_phone": false
+  },
+  {
+   "row": 220,
+   "src": 122,
+   "is_duplicate": false,
+   "expected_name": "Оспанов Бауыржан Серикович",
+   "expected_phone": "+7 778 079 35 97",
+   "bad_phone": false
+  },
+  {
+   "row": 221,
+   "src": 153,
+   "is_duplicate": false,
+   "expected_name": "Омаров Бауыржан Иванович",
+   "expected_phone": "+7 702 251 77 85",
+   "bad_phone": false
+  },
+  {
+   "row": 222,
+   "src": 160,
+   "is_duplicate": false,
+   "expected_name": "Серикбаев Алихан Нурланович",
+   "expected_phone": "+7 777 147 32 10",
+   "bad_phone": false
+  },
+  {
+   "row": 223,
+   "src": 240,
+   "is_duplicate": false,
+   "expected_name": "Сулейменов Алихан Иванович",
+   "expected_phone": null,
+   "bad_phone": true
+  },
+  {
+   "row": 224,
+   "src": 210,
+   "is_duplicate": false,
+   "expected_name": "Серикбаев Максим Серикович",
+   "expected_phone": "+7 775 918 03 39",
+   "bad_phone": false
+  },
+  {
+   "row": 225,
+   "src": 75,
+   "is_duplicate": false,
+   "expected_name": "Ким Максим Бауыржанович",
+   "expected_phone": "+7 777 034 82 47",
+   "bad_phone": false
+  },
+  {
+   "row": 226,
+   "src": 22,
+   "is_duplicate": false,
+   "expected_name": "Ахметов Аскар Иванович",
+   "expected_phone": "+7 777 882 08 12",
+   "bad_phone": false
+  },
+  {
+   "row": 227,
+   "src": 109,
+   "is_duplicate": false,
+   "expected_name": "Смагулов Мария Ивановна",
+   "expected_phone": "+7 778 094 02 44",
+   "bad_phone": false
+  },
+  {
+   "row": 228,
+   "src": 241,
+   "is_duplicate": true,
+   "expected_name": "Петров Дана Сериковна",
+   "expected_phone": "+7 702 339 59 62",
+   "bad_phone": false
+  },
+  {
+   "row": 229,
+   "src": 92,
+   "is_duplicate": true,
+   "expected_name": "Иванов Максим Ерланович",
+   "expected_phone": "+7 775 171 23 68",
+   "bad_phone": false
+  },
+  {
+   "row": 230,
+   "src": 96,
+   "is_duplicate": true,
+   "expected_name": "Байжанов Зарина Нурлновна",
+   "expected_phone": "+7 776 179 64 05",
+   "bad_phone": false
+  },
+  {
+   "row": 231,
+   "src": 14,
+   "is_duplicate": true,
+   "expected_name": "Ки Бауыржан Нурланович",
+   "expected_phone": "+7 778 346 57 87",
+   "bad_phone": false
+  },
+  {
+   "row": 232,
+   "src": 125,
+   "is_duplicate": false,
+   "expected_name": "Тулеуов Динара Ерлановна",
+   "expected_phone": "+7 747 925 19 25",
+   "bad_phone": false
+  },
+  {
+   "row": 233,
+   "src": 215,
+   "is_duplicate": false,
+   "expected_name": "Тулеуов Екатерина Бауыржановна",
+   "expected_phone": "+7 776 194 31 14",
+   "bad_phone": false
+  },
+  {
+   "row": 234,
+   "src": 140,
+   "is_duplicate": false,
+   "expected_name": "Байжанов Алихан Нурланович",
+   "expected_phone": "+7 701 585 27 72",
+   "bad_phone": false
+  },
+  {
+   "row": 235,
+   "src": 146,
+   "is_duplicate": false,
+   "expected_name": "Тулеуов Динара Ерлановна",
+   "expected_phone": "+7 778 202 97 02",
+   "bad_phone": false
+  },
+  {
+   "row": 236,
+   "src": 100,
+   "is_duplicate": false,
+   "expected_name": "Сулейменов Айгерим Нурлановна",
+   "expected_phone": "+7 701 539 50 24",
+   "bad_phone": false
+  },
+  {
+   "row": 237,
+   "src": 12,
+   "is_duplicate": false,
+   "expected_name": "Оспанов Аскар Иванович",
+   "expected_phone": "+7 775 701 54 30",
+   "bad_phone": false
+  },
+  {
+   "row": 238,
+   "src": 29,
+   "is_duplicate": true,
+   "expected_name": "Омаров Томирис Бауыржановна",
+   "expected_phone": "+7 747 278 68 01",
+   "bad_phone": false
+  },
+  {
+   "row": 239,
+   "src": 60,
+   "is_duplicate": false,
+   "expected_name": "Оспанов Мария Ерлановна",
+   "expected_phone": "+7 776 855 74 44",
+   "bad_phone": false
+  },
+  {
+   "row": 240,
+   "src": 76,
+   "is_duplicate": false,
+   "expected_name": "Тулеуов Екатерина Нурлановна",
+   "expected_phone": "+7 705 480 86 13",
+   "bad_phone": false
+  },
+  {
+   "row": 241,
+   "src": 72,
+   "is_duplicate": false,
+   "expected_name": "Омаров Томирис Сериковна",
+   "expected_phone": "+7 778 742 96 71",
+   "bad_phone": false
+  },
+  {
+   "row": 242,
+   "src": 180,
+   "is_duplicate": true,
+   "expected_name": "Омаров Дана Ерлановна",
+   "expected_phone": "+7 705 742 05 49",
+   "bad_phone": false
+  },
+  {
+   "row": 243,
+   "src": 67,
+   "is_duplicate": false,
+   "expected_name": "Серикбаев Томирис Нурлановна",
+   "expected_phone": "+7 705 812 06 79",
+   "bad_phone": false
+  },
+  {
+   "row": 244,
+   "src": 138,
+   "is_duplicate": true,
+   "expected_name": "Ким Динара Нурлановна",
+   "expected_phone": "+7 702 851 88 88",
+   "bad_phone": false
+  },
+  {
+   "row": 245,
+   "src": 186,
+   "is_duplicate": false,
+   "expected_name": "Серикбаев Аскар Иванович",
+   "expected_phone": "+7 778 398 22 58",
+   "bad_phone": false
+  },
+  {
+   "row": 246,
+   "src": 236,
+   "is_duplicate": false,
+   "expected_name": "Смагулов Динара Нурлановна",
+   "expected_phone": "+7 777 828 27 42",
+   "bad_phone": false
+  },
+  {
+   "row": 247,
+   "src": 184,
+   "is_duplicate": false,
+   "expected_name": "Иванов Алихан Иванович",
+   "expected_phone": "+7 707 327 27 95",
+   "bad_phone": false
+  },
+  {
+   "row": 248,
+   "src": 141,
+   "is_duplicate": false,
+   "expected_name": "Омаров Анна Аскаровна",
+   "expected_phone": "+7 747 303 05 48",
+   "bad_phone": false
+  },
+  {
+   "row": 249,
+   "src": 178,
+   "is_duplicate": false,
+   "expected_name": "Байжанов Зарина Аскаровна",
+   "expected_phone": "+7 705 620 67 24",
+   "bad_phone": false
+  },
+  {
+   "row": 250,
+   "src": 104,
+   "is_duplicate": false,
+   "expected_name": "Смагулов Иван Иванович",
+   "expected_phone": "+7 747 789 61 18",
+   "bad_phone": false
+  },
+  {
+   "row": 251,
+   "src": 48,
+   "is_duplicate": false,
+   "expected_name": "Ахметов Динара Ерлановна",
+   "expected_phone": "+7 776 272 98 06",
+   "bad_phone": false
+  },
+  {
+   "row": 252,
+   "src": 249,
+   "is_duplicate": false,
+   "expected_name": "Иванов Нурлан Ерланович",
+   "expected_phone": "+7 705 064 36 11",
+   "bad_phone": false
+  },
+  {
+   "row": 253,
+   "src": 52,
+   "is_duplicate": false,
+   "expected_name": "Ким Ерлан Серикович",
+   "expected_phone": "+7 747 529 91 24",
+   "bad_phone": false
+  },
+  {
+   "row": 254,
+   "src": 257,
+   "is_duplicate": false,
+   "expected_name": "Касымов Айгерим Аскаровна",
+   "expected_phone": "+7 776 848 66 61",
+   "bad_phone": false
+  },
+  {
+   "row": 255,
+   "src": 25,
+   "is_duplicate": false,
+   "expected_name": "Омаров Дана Аскаровна",
+   "expected_phone": "+7 777 991 18 38",
+   "bad_phone": false
+  },
+  {
+   "row": 256,
+   "src": 13,
+   "is_duplicate": true,
+   "expected_name": "Серикбаев Нурлан Бауыржанович",
+   "expected_phone": "+7 777 182 27 82",
+   "bad_phone": false
+  },
+  {
+   "row": 257,
+   "src": 80,
+   "is_duplicate": false,
+   "expected_name": "Петров Мадина Бауыржановна",
+   "expected_phone": "+7 707 963 60 57",
+   "bad_phone": false
+  },
+  {
+   "row": 258,
+   "src": 222,
+   "is_duplicate": false,
+   "expected_name": "Ким Зарина Нурлановна",
+   "expected_phone": "+7 777 526 54 79",
+   "bad_phone": false
+  },
+  {
+   "row": 259,
+   "src": 84,
+   "is_duplicate": false,
+   "expected_name": "Иванов Ерлан Бауыржанович",
+   "expected_phone": "+7 702 611 72 40",
+   "bad_phone": false
+  },
+  {
+   "row": 260,
+   "src": 220,
+   "is_duplicate": false,
+   "expected_name": "Смагулов Алия Сериковна",
+   "expected_phone": "+7 702 543 79 93",
+   "bad_phone": false
+  },
+  {
+   "row": 261,
+   "src": 15,
+   "is_duplicate": false,
+   "expected_name": "Серикбаев Асель Аскаровна",
+   "expected_phone": "+7 778 393 01 03",
+   "bad_phone": false
+  },
+  {
+   "row": 262,
+   "src": 247,
+   "is_duplicate": false,
+   "expected_name": "Иванов Асель Ивановна",
+   "expected_phone": "+7 705 975 00 17",
+   "bad_phone": false
+  },
+  {
+   "row": 263,
+   "src": 173,
+   "is_duplicate": false,
+   "expected_name": "Касымов Тимур Ерланович",
+   "expected_phone": "+7 707 757 58 44",
+   "bad_phone": false
+  },
+  {
+   "row": 264,
+   "src": 47,
+   "is_duplicate": false,
+   "expected_name": "Ахметов Асель Ерлановна",
+   "expected_phone": "+7 776 688 93 73",
+   "bad_phone": false
+  },
+  {
+   "row": 265,
+   "src": 38,
+   "is_duplicate": false,
+   "expected_name": "Тулеуов Динара Бауыржановна",
+   "expected_phone": "+7 705 994 68 04",
+   "bad_phone": false
+  },
+  {
+   "row": 266,
+   "src": 82,
+   "is_duplicate": false,
+   "expected_name": "Жумабаев Аскар Бауыржанович",
+   "expected_phone": "+7 705 621 74 59",
+   "bad_phone": false
+  },
+  {
+   "row": 267,
+   "src": 257,
+   "is_duplicate": true,
+   "expected_name": "Касымов Агерим Аскаровна",
+   "expected_phone": "+7 776 848 66 61",
+   "bad_phone": false
+  },
+  {
+   "row": 268,
+   "src": 87,
+   "is_duplicate": false,
+   "expected_name": "Омаров Максим Ерланович",
+   "expected_phone": "+7 778 217 59 46",
+   "bad_phone": false
+  },
+  {
+   "row": 269,
+   "src": 175,
+   "is_duplicate": false,
+   "expected_name": "Касымов Ерлан Иванович",
+   "expected_phone": "+7 747 842 19 93",
+   "bad_phone": false
+  },
+  {
+   "row": 270,
+   "src": 275,
+   "is_duplicate": false,
+   "expected_name": "Серикбаев Томирис Аскаровна",
+   "expected_phone": "+7 701 032 36 51",
+   "bad_phone": false
+  },
+  {
+   "row": 271,
+   "src": 252,
+   "is_duplicate": false,
+   "expected_name": "Ким Айгерим Вановна",
+   "expected_phone": "+7 705 753 26 97",
+   "bad_phone": false
+  },
+  {
+   "row": 272,
+   "src": 133,
+   "is_duplicate": false,
+   "expected_name": "Серикбаев Ерлан Серикович",
+   "expected_phone": "+7 775 060 68 53",
+   "bad_phone": false
+  },
+  {
+   "row": 273,
+   "src": 90,
+   "is_duplicate": true,
+   "expected_name": "Касымов Дмитрий Нурланович",
+   "expected_phone": "+7 747 210 47 09",
+   "bad_phone": false
+  },
+  {
+   "row": 274,
+   "src": 10,
+   "is_duplicate": false,
+   "expected_name": "Серикбаев Дмитрий Иванович",
+   "expected_phone": "+7 747 514 62 70",
+   "bad_phone": false
+  },
+  {
+   "row": 275,
+   "src": 150,
+   "is_duplicate": false,
+   "expected_name": "Жумабаев Данияр Бауыржанович",
+   "expected_phone": "+7 777 155 18 84",
+   "bad_phone": false
+  },
+  {
+   "row": 276,
+   "src": 17,
+   "is_duplicate": false,
+   "expected_name": "Омаров Анна Сериковна",
+   "expected_phone": "+7 707 116 56 67",
+   "bad_phone": false
+  },
+  {
+   "row": 277,
+   "src": 37,
+   "is_duplicate": false,
+   "expected_name": "Сулейменов Дана Бауыржановна",
+   "expected_phone": "+7 747 846 56 48",
+   "bad_phone": false
+  },
+  {
+   "row": 278,
+   "src": 231,
+   "is_duplicate": false,
+   "expected_name": "Оспанов Данияр Ерланович",
+   "expected_phone": "+7 778 673 62 26",
+   "bad_phone": false
+  },
+  {
+   "row": 279,
+   "src": 83,
+   "is_duplicate": false,
+   "expected_name": "Сулейменов Алихан Бауыржанович",
+   "expected_phone": "+7 778 657 80 91",
+   "bad_phone": false
+  },
+  {
+   "row": 280,
+   "src": 115,
+   "is_duplicate": false,
+   "expected_name": "Касымов Артём Иванович",
+   "expected_phone": "+7 775 160 60 71",
+   "bad_phone": false
+  },
+  {
+   "row": 281,
+   "src": 245,
+   "is_duplicate": false,
+   "expected_name": "Омаров Нурлан Серикович",
+   "expected_phone": "+7 778 457 75 90",
+   "bad_phone": false
+  },
+  {
+   "row": 282,
+   "src": 51,
+   "is_duplicate": true,
+   "expected_name": "Омаров Дмитрий Аскарович",
+   "expected_phone": "+7 701 330 92 32",
+   "bad_phone": false
+  },
+  {
+   "row": 283,
+   "src": 192,
+   "is_duplicate": false,
+   "expected_name": "Нурпеисов Алия Нурлановна",
+   "expected_phone": "+7 702 069 03 31",
+   "bad_phone": false
+  },
+  {
+   "row": 284,
+   "src": 279,
+   "is_duplicate": false,
+   "expected_name": "Смагулов Мадина Бауыржановна",
+   "expected_phone": "+7 778 380 65 78",
+   "bad_phone": false
+  },
+  {
+   "row": 285,
+   "src": 119,
+   "is_duplicate": true,
+   "expected_name": "Нурпеисов Алиянурлановна",
+   "expected_phone": "+7 705 921 27 79",
+   "bad_phone": false
+  },
+  {
+   "row": 286,
+   "src": 193,
+   "is_duplicate": false,
+   "expected_name": "Жумабаев Иван Бауыржанович",
+   "expected_phone": "+7 701 306 73 83",
+   "bad_phone": false
+  },
+  {
+   "row": 287,
+   "src": 252,
+   "is_duplicate": true,
+   "expected_name": "Ким Айгерим Ивановна",
+   "expected_phone": "+7 705 753 26 97",
+   "bad_phone": false
+  },
+  {
+   "row": 288,
+   "src": 211,
+   "is_duplicate": false,
+   "expected_name": "Серикбаев Аружан Ерлановна",
+   "expected_phone": null,
+   "bad_phone": true
+  },
+  {
+   "row": 289,
+   "src": 88,
+   "is_duplicate": true,
+   "expected_name": "Иванов Мадина Сериковна",
+   "expected_phone": "+7 777 136 95 94",
+   "bad_phone": false
+  },
+  {
+   "row": 290,
+   "src": 214,
+   "is_duplicate": false,
+   "expected_name": "Ким Иван Серикович",
+   "expected_phone": "+7 775 047 73 58",
+   "bad_phone": false
+  },
+  {
+   "row": 291,
+   "src": 224,
+   "is_duplicate": false,
+   "expected_name": "Касымов Максим Ерланович",
+   "expected_phone": "+7 702 672 43 42",
+   "bad_phone": false
+  },
+  {
+   "row": 292,
+   "src": 197,
+   "is_duplicate": false,
+   "expected_name": "Оспанов Бауыржан Серикович",
+   "expected_phone": "+7 778 826 34 35",
+   "bad_phone": false
+  },
+  {
+   "row": 293,
+   "src": 24,
+   "is_duplicate": false,
+   "expected_name": "Ким Артём Ерланович",
+   "expected_phone": "+7 747 353 46 24",
+   "bad_phone": false
+  },
+  {
+   "row": 294,
+   "src": 0,
+   "is_duplicate": false,
+   "expected_name": "Ахметов Санжар Ерланович",
+   "expected_phone": "+7 707 321 81 96",
+   "bad_phone": false
+  },
+  {
+   "row": 295,
+   "src": 55,
+   "is_duplicate": false,
+   "expected_name": "Серикбаев Бауыржан Ерланович",
+   "expected_phone": "+7 777 262 84 98",
+   "bad_phone": false
+  },
+  {
+   "row": 296,
+   "src": 131,
+   "is_duplicate": false,
+   "expected_name": "Омаров Бауыржан Иванович",
+   "expected_phone": "+7 778 623 92 40",
+   "bad_phone": false
+  },
+  {
+   "row": 297,
+   "src": 179,
+   "is_duplicate": false,
+   "expected_name": "Ким Екатерина Аскаровна",
+   "expected_phone": "+7 775 478 87 28",
+   "bad_phone": false
+  },
+  {
+   "row": 298,
+   "src": 34,
+   "is_duplicate": false,
+   "expected_name": "Сулейменов Дана Ерлановна",
+   "expected_phone": "+7 775 868 50 14",
+   "bad_phone": false
+  },
+  {
+   "row": 299,
+   "src": 127,
+   "is_duplicate": false,
+   "expected_name": "Тулеуов Динара Ивановна",
+   "expected_phone": "+7 775 054 23 57",
+   "bad_phone": false
+  },
+  {
+   "row": 300,
+   "src": 107,
+   "is_duplicate": false,
+   "expected_name": "Оспанов Артём Ерланович",
+   "expected_phone": "+7 702 656 04 94",
+   "bad_phone": false
+  },
+  {
+   "row": 301,
+   "src": 135,
+   "is_duplicate": false,
+   "expected_name": "Жумабаев Максим Иванович",
+   "expected_phone": "+7 701 104 32 89",
+   "bad_phone": false
+  },
+  {
+   "row": 302,
+   "src": 5,
+   "is_duplicate": false,
+   "expected_name": "Тулеуов Асель Нурлановна",
+   "expected_phone": "+7 775 534 19 28",
+   "bad_phone": false
+  },
+  {
+   "row": 303,
+   "src": 228,
+   "is_duplicate": false,
+   "expected_name": "Петров Динара Сериковна",
+   "expected_phone": "+7 778 250 71 46",
+   "bad_phone": false
+  },
+  {
+   "row": 304,
+   "src": 171,
+   "is_duplicate": false,
+   "expected_name": "Омаров Екатерина Сериковна",
+   "expected_phone": "+7 701 283 85 78",
+   "bad_phone": false
+  },
+  {
+   "row": 305,
+   "src": 45,
+   "is_duplicate": false,
+   "expected_name": "Касымов Тимур Ерланович",
+   "expected_phone": "+7 775 812 23 62",
+   "bad_phone": false
+  },
+  {
+   "row": 306,
+   "src": 85,
+   "is_duplicate": false,
+   "expected_name": "Ахметов Алия Ерлановна",
+   "expected_phone": "+7 775 623 86 92",
+   "bad_phone": false
+  },
+  {
+   "row": 307,
+   "src": 163,
+   "is_duplicate": true,
+   "expected_name": "Жумабаев Екатерина Бауыржановна",
+   "expected_phone": "+7 777 480 16 24",
+   "bad_phone": false
+  },
+  {
+   "row": 308,
+   "src": 177,
+   "is_duplicate": false,
+   "expected_name": "Нурпеисов Бауыржан Бауыржанович",
+   "expected_phone": "+7 777 734 54 01",
+   "bad_phone": false
+  },
+  {
+   "row": 309,
+   "src": 121,
+   "is_duplicate": true,
+   "expected_name": "Петров Артём Аскарович",
+   "expected_phone": "+7 747 770 05 41",
+   "bad_phone": false
+  },
+  {
+   "row": 310,
+   "src": 39,
+   "is_duplicate": false,
+   "expected_name": "Омаров Екатерина Ивановна",
+   "expected_phone": "+7 775 777 38 72",
+   "bad_phone": false
+  },
+  {
+   "row": 311,
+   "src": 169,
+   "is_duplicate": false,
+   "expected_name": "Иванов Дмитрий Иванович",
+   "expected_phone": "+7 707 097 28 96",
+   "bad_phone": false
+  },
+  {
+   "row": 312,
+   "src": 72,
+   "is_duplicate": true,
+   "expected_name": "Омаров Томирис Сериковна",
+   "expected_phone": "+7 778 742 96 71",
+   "bad_phone": false
+  },
+  {
+   "row": 313,
+   "src": 254,
+   "is_duplicate": false,
+   "expected_name": "Ким Санжар Иванович",
+   "expected_phone": "+7 747 043 89 83",
+   "bad_phone": false
+  },
+  {
+   "row": 314,
+   "src": 53,
+   "is_duplicate": false,
+   "expected_name": "Иванов Иван Бауыржанович",
+   "expected_phone": "+7 776 631 93 14",
+   "bad_phone": false
+  },
+  {
+   "row": 315,
+   "src": 15,
+   "is_duplicate": true,
+   "expected_name": "Сеикбаев Асель Аскаровна",
+   "expected_phone": "+7 778 393 01 03",
+   "bad_phone": false
+  },
+  {
+   "row": 316,
+   "src": 113,
+   "is_duplicate": false,
+   "expected_name": "Серикбаев Алия Бауыржановна",
+   "expected_phone": "+7 777 840 36 90",
+   "bad_phone": false
+  }
+ ]
+}
