@@ -4,8 +4,6 @@
 |---|---|---|
 | Everyday | Aqyl Agent: агент для таблиц, который доказывает, что ничего не испортил | [everyday/aqyl-agent](everyday/aqyl-agent) |
 
-Инструкция по запуску: [на русском](everyday/aqyl-agent/README.ru.md).
-
 # Team repository: Aqyl Agent
 
 | Track | Project | Folder |
