@@ -1,7 +1,15 @@
-# Репозиторий команды: Aqyl Agent / Team repository: Aqyl Agent
+# Репозиторий команды: Aqyl Agent
 
-| Трек / Track | Проект / Project | Папка / Folder |
+| Трек | Проект | Папка |
 |---|---|---|
-| Everyday / Повседневные задачи | Aqyl Agent: агент для таблиц, который объясняет каждое изменение и проверяет результат / a spreadsheet agent that explains every change and verifies the result | [everyday/aqyl-agent](everyday/aqyl-agent) |
+| Everyday | Aqyl Agent: агент для таблиц, который доказывает, что ничего не испортил | [everyday/aqyl-agent](everyday/aqyl-agent) |
 
-Инструкции по запуску: [на русском](everyday/aqyl-agent/README.ru.md) | [English](everyday/aqyl-agent/README.md).
+Инструкция по запуску: [на русском](everyday/aqyl-agent/README.ru.md).
+
+# Team repository: Aqyl Agent
+
+| Track | Project | Folder |
+|---|---|---|
+| Everyday | Aqyl Agent: a spreadsheet agent that proves it did not break anything | [everyday/aqyl-agent](everyday/aqyl-agent) |
+
+How to run it: [everyday/aqyl-agent/README.md](everyday/aqyl-agent/README.md) (English), [README.ru.md](everyday/aqyl-agent/README.ru.md) (Russian).
